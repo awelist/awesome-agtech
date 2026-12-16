@@ -39,6 +39,7 @@ Technologies that optimize inputs and improve efficiency through data and automa
 - [John Deere Operations Center](https://operationscenter.deere.com/) — Platform for analyzing farm data and optimizing equipment use.
 - [Raven Precision](https://ravenind.com/) — Precision agriculture technologies for guidance, control, and data management.
 - [Topcon Agriculture](https://www.topconpositioning.com/solutions/agriculture) — Precision positioning and control systems for farming.
+- [MistCulture CEA Formulas](https://github.com/MistCulture/cea-formulas) - MIT-licensed reference implementations of hydroponic stoichiometry, Magnus-Tetens leaf-offset VPD, and PAR/DLI equations, paired with 31 free browser-private calculators at [mistculture.com/tools](https://mistculture.com/tools/).
 
 ## Robotics & Automation
 
