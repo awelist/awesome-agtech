@@ -34,6 +34,8 @@ Digital platforms for planning, monitoring, and managing farm operations.
 
 ## Precision Agriculture
 
+- [MistCulture CEA Formulas](https://github.com/MistCulture/cea-formulas) - MIT-licensed JS/Python implementations of hydroponic stoichiometry, Magnus-Tetens VPD, and PAR/DLI equations.
+
 Technologies that optimize inputs and improve efficiency through data and automation.
 
 - [John Deere Operations Center](https://operationscenter.deere.com/) — Platform for analyzing farm data and optimizing equipment use.
